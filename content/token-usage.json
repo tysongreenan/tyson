@@ -1,38 +1,38 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "since": "2026-09-23",
-  "total": 43482404665,
-  "cacheRead": 42483855247,
-  "output": 119632682,
-  "messages": 163549,
-  "sessions": 4904,
+  "total": 46308274813,
+  "cacheRead": 45230548133,
+  "output": 131434331,
+  "messages": 175310,
+  "sessions": 5108,
   "providers": {
     "Claude Code": {
-      "input": 157561532,
-      "cacheRead": 42032125455,
-      "cacheWrite": 706776736,
-      "output": 117144728,
-      "messages": 159801,
-      "sessions": 4510,
-      "total": 43013608451
+      "input": 175884350,
+      "cacheRead": 44773431077,
+      "cacheWrite": 755380774,
+      "output": 128924708,
+      "messages": 171470,
+      "sessions": 4704,
+      "total": 45833620909
     },
     "Codex": {
-      "input": 14436286,
-      "cacheRead": 226190464,
+      "input": 14895979,
+      "cacheRead": 231577728,
       "cacheWrite": 0,
-      "output": 964974,
-      "messages": 3669,
-      "sessions": 385,
-      "total": 241591724
+      "output": 986643,
+      "messages": 3761,
+      "sessions": 395,
+      "total": 247460350
     },
     "Grok": {
-      "input": 142182,
+      "input": 131246,
       "cacheRead": 225539328,
       "cacheWrite": 0,
       "output": 1522980,
       "messages": 79,
       "sessions": 9,
-      "total": 227204490
+      "total": 227193554
     }
   }
 }
