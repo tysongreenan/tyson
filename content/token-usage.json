@@ -1,29 +1,29 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "since": "2026-11-03",
-  "total": 28786231502,
-  "cacheRead": 28141487437,
-  "output": 97568664,
-  "messages": 124373,
-  "sessions": 1909,
+  "total": 29720862055,
+  "cacheRead": 29046234012,
+  "output": 100736658,
+  "messages": 128458,
+  "sessions": 1989,
   "providers": {
     "Claude Code": {
-      "input": 264676,
-      "cacheRead": 28089513377,
-      "cacheWrite": 544399337,
-      "output": 97414260,
-      "messages": 123709,
-      "sessions": 1865,
-      "total": 28731591650
+      "input": 273932,
+      "cacheRead": 29011671477,
+      "cacheWrite": 572574675,
+      "output": 100656709,
+      "messages": 127998,
+      "sessions": 1959,
+      "total": 29685176793
     },
     "Codex": {
-      "input": 2511388,
-      "cacheRead": 51974060,
+      "input": 1042778,
+      "cacheRead": 34562535,
       "cacheWrite": 0,
-      "output": 154404,
-      "messages": 664,
-      "sessions": 44,
-      "total": 54639852
+      "output": 79949,
+      "messages": 460,
+      "sessions": 30,
+      "total": 35685262
     }
   }
 }
